@@ -1,8 +1,8 @@
 Welcome to the EventDelegateSystem wiki!
 
-When we started making our own custom version of a UI Event System based on previous implementations we decided to share our project with the community. We are giving the code for free as we wanted that anyone could feel welcome to improve it and perfect it.
+When we started making our own custom version of a UI Event System we wanted to give the code for free as anyone could feel welcome to improve it and perfect it.
 
-So back into the code, the Event System is very easy and straightforward to use, lets take a look at our example snippet:
+So jumping into the code! The Event System is very easy and straightforward to use, lets take a look at our example snippet:
 
 > using UIEventDelegate;
 >
