@@ -19,7 +19,7 @@ So back into the code, the Event System is very easy and straightforward to use,
 >     }
 > }
 
-As you can see you only need to include the UIEventDelegate namespace in your script, and declare your own list of events using the ReorderableEventList type. At this point you if you switch to Unity you are able to see an OnEnableEvents list that we can edit as we want, but we still need to tell that list when we want to execute our events. In this case we are notifying when this script has being enabled so we execute our event list on the OnEnable method that Unity will call for us.
+As you can see you only need to include the UIEventDelegate namespace in your script, and declare your own list of events using the ReorderableEventList type. At this point you can switch to Unity if you want to and you will able to see the OnEnableEvents list that we can edit as we want, but we still need to tell that list when we want to execute our events. In this case we are notifying when this script has being enabled so we execute our event list on the OnEnable method that Unity will call for us.
 
 You can create as many lists as events you want or need to create.
 
